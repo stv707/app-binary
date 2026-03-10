@@ -10,7 +10,7 @@ import datetime
 
 
 APP_NAME = "Apps-Binary"
-APP_VERSION = "1.0.0"
+APP_VERSION = "2.0.0"
 
 BANNER = r"""
    _                        ____  _
@@ -61,7 +61,7 @@ def main() -> None:
     print_table(info)
 
     print()
-    print("✅ Demo Binary is running successfully!")
+    print("✅ Demo Binary v2 is running successfully!")
     print()
 
     # Keep the window open when double-clicked on Windows
