@@ -61,7 +61,7 @@ def main() -> None:
     print_table(info)
 
     print()
-    print("✅ Binary is running successfully!")
+    print("✅ Demo Binary is running successfully!")
     print()
 
     # Keep the window open when double-clicked on Windows
